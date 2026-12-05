@@ -5,3 +5,6 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = []
+
+[tool.ruff.lint]
+ignore = ["SIM115"]  # bare open() is fine for AoC scripts
