@@ -22,4 +22,4 @@ def solve_fast(program: str) -> int:
     return total
 
 
-print(solve_fast(open('day_02/1.in').read()))
+print(solve_fast(open('day_02/0.in').read()))

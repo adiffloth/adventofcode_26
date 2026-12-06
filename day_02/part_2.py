@@ -31,4 +31,4 @@ def solve_part2_direct(program: str) -> int:
 
     return total
 
-print(solve_part2_direct(open('day_02/1.in').read()))
+print(solve_part2_direct(open('day_02/0.in').read()))
