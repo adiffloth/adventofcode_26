@@ -1,5 +1,5 @@
-from z3 import Real, Solver, Or, sat, unsat
-from part_2 import parse_at, parse_from, parse_between
+from part_2 import parse_at, parse_between, parse_from
+from z3 import Or, Real, Solver, sat, unsat
 
 
 def solve(lines, target):
